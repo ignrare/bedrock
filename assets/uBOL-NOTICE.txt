@@ -1,0 +1,8 @@
+uBlock Origin Lite 2026.1223.54 for Chromium
+Copyright Raymond Hill and contributors.
+Unmodified upstream extension distributed under GPLv3. See ubol/LICENSE.txt.
+Release and upstream source links:
+https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1223.54
+https://github.com/gorhill/uBlock
+Build instructions are in ubol/README.md. Filter data retains upstream notices.
+Bedrock is an independent project.

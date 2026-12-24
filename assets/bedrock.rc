@@ -1,0 +1,28 @@
+1 ICON "bedrock.ico"
+1 VERSIONINFO
+FILEVERSION 0,2,1,0
+PRODUCTVERSION 0,2,1,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x2L
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "Bedrock"
+   VALUE "FileDescription", "Bedrock Browser"
+   VALUE "FileVersion", "0.2.1"
+   VALUE "InternalName", "Bedrock"
+   VALUE "OriginalFilename", "Bedrock.exe"
+   VALUE "ProductName", "Bedrock"
+   VALUE "ProductVersion", "0.2.1"
+   VALUE "LegalCopyright", "Bedrock contributors. CEF and Chromium credits in CEF-LICENSE.txt and CREDITS.html."
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

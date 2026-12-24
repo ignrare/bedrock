@@ -1,0 +1,10 @@
+The EasyList authors (https://easylist.to/)
+https://easylist.to/pages/licence.html
+https://github.com/easylist/easylist/blob/4e5b59cd025606498b7cf754139f350313482027/easylist/easylist_adservers.txt
+
+Bedrock's embedded ad-hosts.txt is an adaptation of this file, limited to
+unconditional domain rules. Rule delimiters were removed, duplicates
+eliminated and hosts sorted. The adapted list is provided under Creative
+Commons Attribution-ShareAlike 3.0 Unported.
+https://creativecommons.org/licenses/by-sa/3.0/
+No endorsement by EasyList is implied.
