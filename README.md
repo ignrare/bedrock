@@ -15,7 +15,7 @@ Bedrock:
 - 15 blank pages: fixed 0% cpu usage and 2,3mb fixed ram usage
 - around 40 blank pages: still 0% cpu usage and 2,3mb fixed ram usage although cpu usage may spike up to 0,1% - 1,2% while loading if u spam create them
 
-i only benchmarked it against brave since that was what i used for years now and i had enough, this is still far from bedrock's full potential since the engine is still chromium based which is poorly optimized, so i just wanted to release this version of the browser if anyone stumbles upon it and wants less resource usage, and when ur reading this theres a good chance that i already started rewriting chromium, im going to rewrite it incrementally and commit each update and show benchmarks if theres a meaningful difference, or not, ill decide, after the rewritten chromium is done, ill likely start my very own search engine
+i only benchmarked it against a DEBLOATED brave since that was what i used for years now and i had enough, this is still far from bedrock's full potential since the engine is still chromium based which is poorly optimized, so i just wanted to release this version of the browser if anyone stumbles upon it and wants less resource usage, and when ur reading this theres a good chance that i already started rewriting chromium, im going to rewrite it incrementally and commit each update and show benchmarks if theres a meaningful difference, or not, ill decide, after the rewritten chromium is done, ill likely start my very own search engine
 
 if u got questions/suggestions:
 Discord: ignarmani
