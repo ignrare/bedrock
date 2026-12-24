@@ -2,6 +2,8 @@ so this is bedrock, a browser, made it cuz i just hate having brave going near 2
 
 also this browser was made for max performance while still looking semi decent so i wouldnt throw up when looking at it or looking at its resource usage, so dont expect a flashy looking browser
 
+also if u wonder why the release is in 1 commit, well because its not really hard to make a browser i js made it interesting for myself to make it in rust since i havent done that before, but i had experience with browser making so i was done with it pretty fast in a couple of days, and if ur wondering why the release has +55k lines, thats because 49k of them are for the adblocker which kinda doesnt work
+
 so, here are the benchmarks:
 
 Brave:
