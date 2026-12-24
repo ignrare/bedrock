@@ -23,3 +23,37 @@ Discord: ignarmani
 <img width="1919" height="1048" alt="image" src="https://github.com/user-attachments/assets/80679f5e-c5f7-4325-a010-5ca2a3f54de8" />
 
 this is how it looks, nothing fancy but gets the job done, below this will come the new updates, which will first be a chrome webstore integration since i forgot to implement that, also theres a built in adblocker which only sometimes work so yeah gl
+
+also here are build instructions:
+
+requirements:
+- windows 10 or 11 (idk if i plan on adding multi platform support)
+- rust stable (msvc toolchain)
+- visual studio 2022/25 build tools w/ desktop development c++
+- windows sdk
+- cmake
+- Ninja
+- Git
+
+how to build:
+
+open a x64 dev powershell and run:
+
+- git clone https://github.com/ignrare/bedrock.git
+- cd bedrock
+- .\build.ps1
+
+the build script automaticly downloads the pinned CEF binaries and ublock origin lite (yes), compiles bedrock and packages the application, dont be surprised, first build may take several minutes
+
+how to run  it:
+
+.\dist\Bedrock\Bedrock.exe
+
+keep the entire dist/Bedrock dir together, the executable requires its accompanying libs and resources
+
+running tests:
+
+- cargo test --workspace --release --locked
+- .\scripts\smoke.ps1
+
+thats all
